@@ -1,6 +1,6 @@
 {
- "date": "2026-11-27",
- "sunrise": "06:59",
+ "date": "2026-11-28",
+ "sunrise": "07:00",
  "frames": 24,
  "times": [
   "06:21",
@@ -29,5 +29,6 @@
   "08:16"
  ],
  "place": "Longs Peak, Rocky Mountain National Park",
- "source": "Longs Peak, Rocky Mountain National Park (NPS webcam)"
+ "source": "Longs Peak, Rocky Mountain National Park (NPS webcam)",
+ "credit": "National Park Service"
 }
